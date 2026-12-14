@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Aree</string>
+    <string name="channel_namaz_name">Namaz Reminders</string>
+    <string name="channel_namaz_desc">Respectful daily reminders for Fajr, Zuhr, Asr, Maghrib, and Isha prayers</string>
+    <string name="channel_routine_name">Routine &amp; Wellness</string>
+    <string name="channel_routine_desc">Gym, Daily Routine, Madarsa, Sleep, Wake-up, and Custom reminders from Aree</string>
+    <string name="channel_silent_name">Quiet Reminders</string>
+    <string name="channel_silent_desc">Silent visual reminders when sound is turned off</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_categories">Reminders</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_reminder">Add new reminder</string>
+    <string name="cd_edit_reminder">Edit reminder</string>
+    <string name="cd_delete_reminder">Delete reminder</string>
+</resources>

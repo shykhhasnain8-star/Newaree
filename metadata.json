@@ -1,0 +1,6 @@
+{
+  "name": "Aree",
+  "description": "A warm, expressive Android reminder companion for Namaz, Gym, Daily Routine, Madarsa, Sleep, Wake-up, and Custom schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

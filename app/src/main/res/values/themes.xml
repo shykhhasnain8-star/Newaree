@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Aree" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/aree_warm_sand</item>
+    </style>
+</resources>
