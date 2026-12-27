@@ -1,5 +1,6 @@
 <resources>
     <string name="app_name">Aree</string>
+    <string name="default_web_client_id">483686352588-arpmibq62ebj1cfbrdavpvnm9ouaoadr.apps.googleusercontent.com</string>
     <string name="channel_namaz_name">Namaz Reminders</string>
     <string name="channel_namaz_desc">Respectful daily reminders for Fajr, Zuhr, Asr, Maghrib, and Isha prayers</string>
     <string name="channel_routine_name">Routine &amp; Wellness</string>
