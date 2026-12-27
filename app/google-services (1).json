@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "483686352588",
+    "project_id": "new-arise-39928",
+    "storage_bucket": "new-arise-39928.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483686352588:android:f03e75f5057631dd9f2469",
+        "android_client_info": {
+          "package_name": "com.aistudio.aree.hnqrvz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "483686352588-k18j3tt4g4ipgtd42lbe5dfki3ibsh98.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.aree.hnqrvz",
+            "certificate_hash": "f96c179f9effa646ada2dfb14d1177519d02c5be"
+          }
+        },
+        {
+          "client_id": "483686352588-arpmibq62ebj1cfbrdavpvnm9ouaoadr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApJ8LUWfFsTVgP6qfEv_4r8ATzc-Em38A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "483686352588-arpmibq62ebj1cfbrdavpvnm9ouaoadr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
